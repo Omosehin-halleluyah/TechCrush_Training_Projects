@@ -1,0 +1,125 @@
+body{
+    background-color: hsl(0, 0%, 96%);
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+#item-container1{
+    background-color: hsl(263, 55%, 52%);
+    background-image: url(https://res.cloudinary.com/dq6cziu3g/image/upload/v1775834921/bg-pattern-quotation_mml5it.svg);
+    background-repeat: no-repeat;
+    background-position: right 50px top 0px;
+    background-size: auto 40%;
+    grid-column: 1/3;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 30px 80px 20px 20px hsl(214, 17%, 92%);
+}
+#item-container2{
+    background-color: hsl(217, 19%, 35%);
+    grid-column: 3/4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 30px 80px 20px 20px hsl(214, 17%, 92%);
+}
+#item-container3{
+    background-color: hsl(0, 0%, 100%);
+    grid-column: 4/5;
+    grid-row: 1/3;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 30px 80px 20px 12px hsl(214, 17%, 92%);
+}
+#item-container4{
+    background-color: hsl(0, 0%, 100%);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 30px 80px 20px 20px hsl(214, 17%, 92%);
+}
+#item-container5{
+    background-color:hsl(222, 29%, 14%);
+    grid-column: 2/4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 30px 80px 20px 20px hsl(214, 17%, 92%);
+}
+.image-div{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+h4{
+    line-height: 0px;
+}
+.h2-large{
+    color: hsl(290, 100%, 96%);
+    font-size: 1.45rem;
+}
+.p-large{
+    color: hsl(0, 0%, 81%);
+}
+.h2-dark{
+    color: hsl(224, 7%, 41%);
+    font-size: 1.45rem;
+}
+.p-dark{
+    color: hsl(217, 19%, 35%);
+}
+.h2-dark-large{
+    color: hsl(0, 0%, 100%);
+    font-size: 1.45rem;
+}
+.p-dark-large{
+    color: hsl(214, 17%, 92%);
+}
+.access-clipboard-container{
+    margin-bottom: 100px;
+    margin-top: 50px;
+}
+a:active{
+    color: hsl(170, 65%, 42%);
+}
+a:hover{
+    color: hsl(170, 65%, 42%);
+    cursor: pointer;
+}
+@media  (max-width: 768px){
+    .container{
+    width: 80%;
+    display: grid;
+    grid-template-columns:  1fr;
+    gap: 30px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+#item-container1, #item-container2, #item-container3, #item-container5 {
+    grid-column: 1;
+}
+#item-container3{
+    grid-row: auto;
+}
+#item-container1{
+    background-color: hsl(263, 55%, 52%);
+    background-image: none;
+    
+}
+}

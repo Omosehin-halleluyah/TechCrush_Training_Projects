@@ -1,0 +1,95 @@
+body{
+    background-color: hsl(204, 43%, 93%);
+    height: 100vh;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    
+    
+}
+.section-div{
+    width: 80%;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    
+}
+.signup-header{
+    text-align: left;
+    padding: 40px;
+}
+h2{
+    color: hsl(179, 62%, 43%);
+}
+h3{
+    color: hsl(71, 73%, 54%);
+}
+h4{
+    line-height: 0px;
+}
+p{
+    font-size: 16px;
+    color: hsl(204, 43%, 93%);
+
+}
+.head-p{
+    color: hsl(218, 22%, 67%);
+}
+.signup-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.signup-main{
+    background-color: hsl(179, 62%, 43%);
+    padding: 40px;
+}
+.signup-sideInfo{
+    background-color: hsla(179, 62%, 43%, 0.822);
+    padding: 40px;
+}
+button{
+    background-color: hsl(71, 73%, 54%);
+    color: hsl(204, 43%, 93%);
+    border: none;
+    border-radius: 10px;
+    width: 95%;
+    padding: 20px ;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+}
+@media  (max-width: 768px) {
+    .signup-grid {
+        grid-template-columns: 1fr;
+    }
+    section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}
+@media  (max-width: 375px) {
+    .signup-grid {
+        grid-template-columns: 1fr;
+    }
+    section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+}
+.signup-price{
+    font-weight: 200;
+}
+span{
+    font-size: 25px;
+    font-weight:700 ;
+}

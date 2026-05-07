@@ -1,0 +1,208 @@
+body{
+    background-color: hsl(0, 0%, 100%);
+    background-image: url(https://res.cloudinary.com/dq6cziu3g/image/upload/v1776439226/bg-header-desktop_mvtrhu.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    color: hsl(60, 3%, 69%) ;
+    font-size: 18px;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    max-width: 100%;;
+}
+header{
+     text-align: center;
+     padding-top: 130px;
+}
+h1{
+    padding-top: 40px;
+    color: hsl(188, 5%, 31%);
+}
+h2{
+    color: hsl(190, 8%, 31%);
+}
+h3{
+    color: hsl(150, 2%, 31%);
+}
+.download-ios{
+    background-color: hsl(171, 100%, 37%);
+    padding: 20px 40px;
+    border-radius: 50px;
+    border: 5px solid hsl(171, 100%, 37%);
+    color: hsl(207, 100%, 98%);
+    margin-bottom: 30px;
+}
+.download-ios:active{
+    box-shadow: 5px 5px 30px 5px hsl(160, 74%, 88%);
+    background-color: hsl(173, 100%, 41%);
+    border: 5px solid hsl(173, 100%, 41%);
+}
+.download-ios:hover{
+    box-shadow: 5px 5px 30px 5px hsl(160, 74%, 88%);
+    cursor: pointer;
+}
+.download-mac{
+    background-color: hsl(229, 99%, 66%);
+    padding: 20px 40px;
+    border-radius: 50px;
+    border:5px solid hsl(229, 99%, 66%);
+    color: hsl(207, 100%, 98%);
+}
+.download-mac:active{
+    box-shadow: 5px 5px 30px 5px hsl(20, 9%, 93%);
+    background-color: hsl(230, 98%, 75%);
+    border: 5px solid hsl(230, 98%, 75%);
+}
+.download-mac:hover{
+    box-shadow: 5px 5px 30px 5px hsl(20, 9%, 93%);
+    cursor: pointer;
+}
+section{
+    text-align: center;
+}
+.keepTrack-div{
+    margin-top: 60px;
+}
+.quick-search-overall-container{
+    display: flex;
+    gap: 50px;
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 120px;
+}
+.quick-search-list-container{
+    display: grid;
+    gap: 20px;
+    padding: 50px;
+}
+.sybols-1-div{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin: 50px;
+    margin-bottom: 150px;
+}
+.symbol-2-container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 40px;
+    margin: 50px;
+}
+footer{
+    background-color: hsl(210, 11%, 96%);
+    display: grid;
+    grid-template-columns: 2fr 5fr 2fr;
+    align-items: center;
+    justify-content: center;
+    padding: 50px ;
+    margin-top: 50px;
+}
+.footer-info{
+    display: flex;
+    gap: 50px;
+}
+.footer-link{
+    display: grid;
+    gap: 30px;
+    
+}
+a{
+    text-decoration: none;
+    color:hsl(180, 3%, 27%) ;
+}
+a:active, .medial-image:active{
+    color: hsl(170, 65%, 42%);
+}
+a:hover, .medial-image:hover{
+    color: hsl(170, 65%, 42%);
+    cursor: pointer;
+}
+.footer-logo{
+    width: 100px;
+    margin-left: 50px;
+}
+.social-media-link{
+    padding-left: 100px;
+    align-items: center;
+}
+.medial-image{
+    padding: 10px;
+}
+.image-device{
+        width:50%;
+    }
+.access-clipboard-container , .access-clipboard-container{
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+@media  (max-width: 768px){
+    body{
+    background-color: hsl(0, 0%, 100%);
+    background-image: url(https://res.cloudinary.com/dq6cziu3g/image/upload/v1776439226/bg-header-mobile_v5kmvi.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: contain;
+    }
+    .button-div{
+        display: grid;
+    }
+    .quick-search-overall-container{
+    display: grid;
+    margin-bottom: 50px;
+    gap: 10px;
+    }
+    footer{
+    background-color: hsl(210, 11%, 96%);
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr;
+    
+
+    }
+    .footer-info{
+    display: grid;
+    gap: 20px;
+    text-align: center;
+    }
+    .footer-logo{
+    width: 100px;
+
+    }
+    .social-media-link{
+        padding-left: 0px;
+    }
+    .sybols-1-div{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 30px ;
+    }
+    .symbol-2-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+    }
+    .logo-image{
+        width: 50%;
+    }
+    .image-device{
+        width: 95%;
+    }
+    .social-media-link{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 40px;
+    }
+    .footer-logo{
+        padding-left: 25%;
+        padding-bottom: 50px;
+    }
+}

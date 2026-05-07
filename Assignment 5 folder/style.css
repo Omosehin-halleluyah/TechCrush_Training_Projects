@@ -1,0 +1,421 @@
+body{
+    background-color: hsl(230, 100%, 95%);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  10px 20px;
+}
+.nav-logo{
+    width: 30%;
+    height: 25px;
+}
+.nav-logo-container{
+    display: flex;
+    align-items: center;
+}
+.nav-link-container{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+i{
+    color: black;
+    font-size: 30px;
+}
+.nav-icon{
+    display: none;
+}
+.nav-button{
+    background-color: hsl(231, 96%, 73%);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    
+}
+.nav-button:hover{
+    background-color: hsl(0, 0%, 5%);
+    cursor: pointer;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+a:hover{
+    opacity: 0.5;
+}
+.header-container{
+    background-color: hsl(0, 0%, 100%);
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+}
+h1{
+    line-height: 0%;
+    text-align: left;
+    padding: 10px 20px;
+    font-family: "Anek Tamil", sans-serif;
+    font-size: 500%;
+    font-weight: 900;
+}
+
+span{
+    color: hsl(228, 95%, 71%);
+}
+/*hero section*/
+img{
+    width: 100%;
+}
+.hero-section-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: space-between;
+}
+.hero-text{
+    margin: 0 20px;
+    text-align: left;
+}
+h2{
+    font-family: "Anek Tamil", sans-serif;
+    font-size: 500%;
+    font-weight: 900;
+    line-height: 0%;
+}
+.hero-text-p{
+    font-size: 92%;
+}
+.about-button{
+    background-color: hsl(230, 100%, 95%);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 100%;
+}
+.about-button:hover{
+    background-color: hsl(0, 0%, 5%);
+    cursor: pointer;
+    color: white;
+}
+/* guide byt expart*/
+.guide-by-section-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.subsection{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.guide-by-card{
+    border-right: 0.5px solid black;
+    padding: 20px;
+}
+.dynamic-gym-card{
+    padding: 20px;
+}
+.guide-by-section-p{
+    font-size: 90%;
+    margin-top: 240px;
+}
+
+/*discover potential*/
+.discover-potential-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    border-bottom: 1px solid black;
+}
+.discover-potential-card{
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    border-top: 1px solid black;
+    margin:  0 -20px;
+}
+li{
+    margin-left: -40px;
+    border-top: 1px solid black;
+    padding-left: 20px;
+    align-items: center;
+}
+h5{
+    font-family: "Anek Tamil", sans-serif;
+    font-weight: 900;
+    font-size: 1.5rem;
+    line-height: 0px;
+    text-transform: uppercase;
+    
+}
+.potential-image{
+    height: 100%;
+}
+.list-p{
+    font-size: 90%;
+   line-height: 0%;
+}
+/*call to action*/
+.call-to-action-container{
+    text-align: center;
+    padding: 100px;
+    background-color: hsl(228, 95%, 71%);
+}
+.call-to-action-h2{
+    font-size: 300%;
+    line-height: 0%;
+}
+/*footer*/
+footer{
+    padding: 20px;
+}
+.footer-header{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-content: center;
+}
+.footerHeading{
+    font-size: 250%;
+    line-height: 0%;
+}
+.footer-logo{
+    width: 25%;
+    height: 100px;
+}
+h6{
+    font-size: 100%;
+    line-height: 0%;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    font-size: 70%;
+    font-weight: bold;
+    
+}
+h6{
+    font-size: 120%;
+    line-height: 0%;
+}
+tr td{
+    padding-right: 40px;
+}
+.social-link{
+    display: flex;
+    flex-direction: column;
+    padding-right: 30px;
+}
+.social-link-a{
+    text-decoration: underline;
+}
+.social-link-a:hover{
+    color: black;
+    opacity: none;
+    text-decoration: none;
+}
+/* tab*/
+@media  (max-width: 1300px){
+    .nav-link-container{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+h1{
+    font-size: 400%;
+    line-height: 0%;
+    text-align: left;
+    padding: 10px 20px;
+}
+h2{
+    font-size: 150%;
+    line-height: 0%;
+}
+.call-to-action-h2{
+    font-size: 250%;
+    line-height: 0%;
+}
+.footerHeading{
+    font-size: 230%;
+    line-height: 0%;
+}
+.footer-logo{
+    width: 25%;
+    height: 100px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    font-size: 70%;
+    font-weight: bold;
+    
+}
+h6{
+    font-size: 120%;
+    line-height: 0%;
+}
+}
+@media  (max-width: 900px){
+    .nav-link-container{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+h1{
+    font-size: 300%;
+    line-height: 0%;
+    text-align: left;
+    padding: 10px 20px;
+}
+h2{
+    font-size: 120%;
+    line-height: 0%;
+}
+.call-to-action-h2{
+    font-size: 200%;
+    line-height: 0%;
+}
+.footerHeading{
+    font-size: 190%;
+    line-height: 0%;
+}
+.footer-logo{
+    width: 25%;
+    height: 100px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    font-size: 70%;
+    font-weight: bold;
+    
+}
+h6{
+    font-size: 120%;
+    line-height: 0%;
+}
+
+}
+@media  (max-width: 756px){
+    .nav-link-overall-container{
+        position: relative;
+        display: flex;
+}
+i{
+    color: black;
+    font-size: 30px;
+}
+.nav-icon{
+    display: block;
+}
+    .nav-link-container{
+    display: none;
+    gap: 20px;
+    align-items: center;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    justify-content: center;
+    background-color: hsl(230, 100%, 95%);
+    padding: 20px 50px;
+    border-radius: 10px;
+    color: white;
+}
+.nav-link-overall-container:active .nav-link-container{
+    display: grid;
+    gap: 20px;
+}
+.header-container{
+    background-color: hsl(0, 0%, 100%);
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+}
+h1{
+    font-size: 200%;
+    line-height: 0%;
+    text-align: left;
+    padding: 10px 20px;
+}
+.hero-section-container{
+   display:flex;
+   flex-direction: column;
+}
+h2{
+    font-size: 100%;
+    line-height: 0%;
+}
+.guide-by-section-container{
+    display: flex;
+    flex-direction: column-reverse;
+
+}
+.subsection{
+    display: grid;
+    grid-template-columns:  1fr;
+}
+.guide-by-card{
+    border-bottom: 1px solid black;
+    padding: 20px;
+}
+.guide-by-section-p{
+    font-size: 90%;
+    margin-top: 10px;
+}
+.discover-potential-container{
+    display: flex;
+    flex-direction: column-reverse;
+    border-bottom: 1px solid black;
+}
+.call-to-action-container{
+    text-align: center;
+    padding: 50px;
+    background-color: hsl(228, 95%, 71%);
+}
+.call-to-action-h2{
+    font-size: 120%;
+    line-height: 0%;
+}
+.footerHeading{
+    font-size: 120%;
+    line-height: 0%;
+}
+.footer-logo{
+    width: 20%;
+    height: 70px;
+}
+h6{
+    font-size: 100%;
+    line-height: 0%;
+}
+.footer-bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 40px;
+    font-size: 70%;
+    font-weight: bold;
+    
+}
+h6{
+    font-size: 120%;
+    line-height: 0%;
+}
+.social-link{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: left;
+    gap: 5px;
+    padding-right: 0px;
+}
+
+}
